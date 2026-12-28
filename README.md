@@ -1,4 +1,4 @@
-# DigitalsWare onboarding
+# DigitalsWare
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,150 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DigitalsWare onboarding is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://digitalsware.com/
+DigitalsWare is an online marketplace that connects independent creators and sellers of digital files, including ebooks, audiobooks, courses, software, datasets, music, graphics, 3D models, and more. The platform offers multilingual support, multiple currencies, and a storefront for creators to list and sell their digital products directly to consumers worldwide.
+
+**Areas:** Marketplace · DigitalGoods · Ebooks · Courses · Software
+
+## DigitalsWare on APIs.io
+
+Everything profiled for DigitalsWare is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/digitalsware-com/](https://apis.io/providers/digitalsware-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (21)
+
+- [DigitalsWare Catalog API](https://apis.io/apis/digitalsware-com/digitalsware-com-catalog-api/) — The catalog API from DigitalsWare, for catalog.
+- [DigitalsWare Category Proposals API](https://apis.io/apis/digitalsware-com/digitalsware-com-category-proposals-api/) — The category-proposals API from DigitalsWare, for category-proposals.
+- [DigitalsWare Connectors API](https://apis.io/apis/digitalsware-com/digitalsware-com-connectors-api/) — The connectors API from DigitalsWare, for connectors.
+- [DigitalsWare Coupons API](https://apis.io/apis/digitalsware-com/digitalsware-com-coupons-api/) — The coupons API from DigitalsWare, for coupons.
+- [DigitalsWare Customers API](https://apis.io/apis/digitalsware-com/digitalsware-com-customers-api/) — The customers API from DigitalsWare, for customers.
+- [DigitalsWare Fetches API](https://apis.io/apis/digitalsware-com/digitalsware-com-fetches-api/) — The fetches API from DigitalsWare, for fetches.
+- [DigitalsWare Import Presets API](https://apis.io/apis/digitalsware-com/digitalsware-com-import-presets-api/) — The import-presets API from DigitalsWare, for import-presets.
+- [DigitalsWare Imports API](https://apis.io/apis/digitalsware-com/digitalsware-com-imports-api/) — The imports API from DigitalsWare, for imports.
+- [DigitalsWare Index API](https://apis.io/apis/digitalsware-com/digitalsware-com-index-api/) — The index API from DigitalsWare, for index.
+- [DigitalsWare Me API](https://apis.io/apis/digitalsware-com/digitalsware-com-me-api/) — The me API from DigitalsWare, for me.
+- [DigitalsWare Orders API](https://apis.io/apis/digitalsware-com/digitalsware-com-orders-api/) — The orders API from DigitalsWare, for orders.
+- [DigitalsWare Products API](https://apis.io/apis/digitalsware-com/digitalsware-com-products-api/) — The products API from DigitalsWare, for products.
+- [DigitalsWare Purchases API](https://apis.io/apis/digitalsware-com/digitalsware-com-purchases-api/) — The purchases API from DigitalsWare, for purchases.
+- [DigitalsWare Reference API](https://apis.io/apis/digitalsware-com/digitalsware-com-reference-api/) — The reference API from DigitalsWare, for reference.
+- [DigitalsWare Register API](https://apis.io/apis/digitalsware-com/digitalsware-com-register-api/) — The register API from DigitalsWare, for register.
+- [DigitalsWare Shop API](https://apis.io/apis/digitalsware-com/digitalsware-com-shop-api/) — The shop API from DigitalsWare, for shop.
+- [DigitalsWare Stats API](https://apis.io/apis/digitalsware-com/digitalsware-com-stats-api/) — The stats API from DigitalsWare, for stats.
+- [DigitalsWare Tokens API](https://apis.io/apis/digitalsware-com/digitalsware-com-tokens-api/) — The tokens API from DigitalsWare, for tokens.
+- [DigitalsWare Upload Links API](https://apis.io/apis/digitalsware-com/digitalsware-com-upload-links-api/) — The upload-links API from DigitalsWare, for upload-links.
+- [DigitalsWare Uploads API](https://apis.io/apis/digitalsware-com/digitalsware-com-uploads-api/) — The uploads API from DigitalsWare, for uploads.
+- [DigitalsWare Webmcp API](https://apis.io/apis/digitalsware-com/digitalsware-com-webmcp-api/) — The webmcp API from DigitalsWare, for webmcp.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [DigitalsWare Agentic Access](https://apis.io/agentic-access/digitalsware-com/digitalsware-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Digitalsware Com Context](https://apis.io/jsonld/digitalsware-com/digitalsware-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DigitalsWare API Rules](https://apis.io/rules/digitalsware-com/digitalsware-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [DigitalsWare Authentication](https://apis.io/security/digitalsware-com/digitalsware-com-authentication/)
+- [DigitalsWare Domain Security](https://apis.io/security/digitalsware-com/digitalsware-com-domain-security/)
+- [DigitalsWare Vulnerability Disclosure](https://apis.io/security/digitalsware-com/digitalsware-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [DigitalsWare Plans Pricing](https://apis.io/plans/digitalsware-com/digitalsware-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://digitalsware.com/)
+- [Documentation](https://digitalsware.com/mcp/onboarding)
+- [API reference](https://digitalsware.com/mcp/onboarding)
+- [Support](https://digitalsware.com/en/contact)
+- [Blog](https://digitalsware.com/en/blog)
+- [Terms of service](https://digitalsware.com/terms)
+- [Privacy policy](https://digitalsware.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 56.1** — strong · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 54.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 50.5 |
+| Access clarity | 50.6 |
+
+**Agent readiness 58.8** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 32.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/digitalsware-com/](https://apis.io/providers/digitalsware-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for DigitalsWare: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/digitalsware-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
